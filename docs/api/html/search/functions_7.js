@@ -1,0 +1,4 @@
+var searchData=
+[
+  ['matrix_0',['Matrix',['../class_matrix.html#a2dba13c45127354c9f75ef576f49269b',1,'Matrix::Matrix()'],['../class_matrix.html#af941be6dc2fd53e939622714c3ad60a1',1,'Matrix::Matrix(const dim_t row, const dim_t col, Initialize rule=Initialize::ZEROS, float a=0.0f, float b=1.0f)'],['../class_matrix.html#ab08c25fb5fa1bf6b261b823acc036eb6',1,'Matrix::Matrix(const dim_t size, Initialize rule=Initialize::ZEROS, float a=0.0f, float b=1.0f)'],['../class_matrix.html#a765f4dcb51b6829311cc3e7576388423',1,'Matrix::Matrix(const Matrix &amp;m)'],['../class_matrix.html#a826736d1dcb35f256fe176244e9054cd',1,'Matrix::Matrix(Matrix &amp;&amp;m) noexcept'],['../class_matrix.html#ae2c81af8167c2540582704c08f3a58e6',1,'Matrix::Matrix(std::initializer_list&lt; std::initializer_list&lt; float &gt; &gt; array)'],['../class_matrix.html#a7ccafc78c68d075e80deebe27023b45a',1,'Matrix::Matrix(const std::vector&lt; std::vector&lt; float &gt; &gt; &amp;vec)']]]
+];
