@@ -1,6 +1,4 @@
-# EasyLinAlg v0.1
-
-[![Docs](https://img.shields.io/badge/docs-red)](sayantanroy-2915.github.io/EasyLinAlg/)
+# EasyLinAlg
 
 Simple custom linear algebra library in C++.
 
@@ -21,9 +19,9 @@ Features:
 - Vector dot product
 - Vector norm
 
-> [!note] \
+> [!NOTE]
 > It's a work in progress.
 
-> [!note] \
+> [!NOTE]
 > **AI disclosure** \
 > AI has been used for assistance and technical discussions. The source code is manually typed.
